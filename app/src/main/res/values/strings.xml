@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoLedger</string>
+    <string name="notification_listener_label">AutoLedger 通知监听</string>
+    <string name="accessibility_service_label">AutoLedger 无障碍辅助采集</string>
+    <string name="accessibility_service_description">仅在本地解析微信支付与支付宝的支付完成页面文本，用于辅助自动记账，绝不上传任何屏幕或聊天内容。</string>
+    <string name="notification_channel_bills_name">待确认账单</string>
+    <string name="notification_channel_bills_desc">自动采集到支付事件后弹出快捷分类确认通知。</string>
+</resources>
